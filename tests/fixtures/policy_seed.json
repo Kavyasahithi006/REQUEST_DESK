@@ -1,0 +1,26 @@
+[
+  {
+    "chunk_id": "general-policy",
+    "document_id": "business-request-policy",
+    "document_version": "2026-01",
+    "title": "Business Request Policy",
+    "text": "Each business request must be classified and routed to the refund or purchase policy before a decision.",
+    "page": 1
+  },
+  {
+    "chunk_id": "refund-30-days",
+    "document_id": "refund-policy",
+    "document_version": "2026-01",
+    "title": "Refund Policy",
+    "text": "Standard refunds are available within 30 days of delivery.",
+    "page": 3
+  },
+  {
+    "chunk_id": "purchase-budget",
+    "document_id": "purchase-policy",
+    "document_version": "2026-02",
+    "title": "Purchase Policy",
+    "text": "Purchases above 1000 dollars require budget approval.",
+    "page": 5
+  }
+]

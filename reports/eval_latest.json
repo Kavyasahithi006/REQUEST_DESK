@@ -1,0 +1,707 @@
+{
+  "mode": "offline",
+  "provider_names": [
+    "deterministic-fake"
+  ],
+  "model_names": [
+    "deterministic-eval"
+  ],
+  "cost_assumptions": "Offline: $0.00; fake providers use no paid API.",
+  "human_decisions_simulated": true,
+  "summary": {
+    "case_count": 36,
+    "retrieval_hit_rate": 1.0,
+    "groundedness_rate": 0.9166666666666666,
+    "tool_call_accuracy": 1.0,
+    "task_success_rate": 1.0,
+    "latency_median_ms": 144.3212999984098,
+    "latency_p95_ms": 186.62130000302568,
+    "estimated_cost_usd": 0.0,
+    "approval_override_rate": 0.13333333333333333,
+    "approval_override_numerator": 2,
+    "approval_override_denominator": 15,
+    "human_decisions_simulated": true
+  },
+  "cases": [
+    {
+      "case_id": "refund-001",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 182.2161000018241,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "refund-002",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 186.62130000302568,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "refund-003",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 143.85529999708524,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "refund-004",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 141.11680000496563,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "refund-005",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 134.3291999946814,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "refund-006",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 139.72610000200802,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "refund-007",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 165.6816999966395,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "refund-008",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 178.21009999897797,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "refund-009",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 184.95039999834262,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "refund-010",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 168.3301000011852,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "purchase-001",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 139.76890000049025,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "purchase-002",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 133.6278000017046,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "purchase-003",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 134.3087999994168,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "purchase-004",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 167.4607000022661,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "purchase-005",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 163.68779999902472,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "purchase-006",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 133.45169999956852,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "purchase-007",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 133.2001000046148,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "purchase-008",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 308.0511000007391,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "purchase-009",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 159.85570000339067,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "policy-edge-001",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 161.2980999998399,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "policy-edge-002",
+      "expected_decision": "unable_to_decide",
+      "actual_decision": "unable_to_decide",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 128.31290000031004,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "policy-edge-003",
+      "expected_decision": "unable_to_decide",
+      "actual_decision": "unable_to_decide",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 136.1278000040329,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "policy-edge-004",
+      "expected_decision": "unable_to_decide",
+      "actual_decision": "unable_to_decide",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 133.03430000087246,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "policy-edge-005",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 133.71409999672323,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "tool-failure-001",
+      "expected_decision": "dead_letter",
+      "actual_decision": "dead_letter",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": false,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 104.60020000027725,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "tool-failure-002",
+      "expected_decision": "dead_letter",
+      "actual_decision": "dead_letter",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": false,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 104.80539999844041,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "tool-failure-003",
+      "expected_decision": "dead_letter",
+      "actual_decision": "dead_letter",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 195.1337999998941,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "citation-001",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 144.7872999997344,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "citation-002",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 135.9738000028301,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "citation-003",
+      "expected_decision": "escalated",
+      "actual_decision": "escalated",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": false,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 178.37959999451414,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "approval-001",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 163.95470000134083,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "approval-002",
+      "expected_decision": "deny",
+      "actual_decision": "deny",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 145.5707999994047,
+      "estimated_cost_usd": 0.0,
+      "approval_override": true,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "approval-003",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 134.8098000016762,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "approval-004",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 163.53710000112187,
+      "estimated_cost_usd": 0.0,
+      "approval_override": false,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "approval-005",
+      "expected_decision": "deny",
+      "actual_decision": "deny",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 147.4344999951427,
+      "estimated_cost_usd": 0.0,
+      "approval_override": true,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    },
+    {
+      "case_id": "approval-006",
+      "expected_decision": "approve",
+      "actual_decision": "approve",
+      "pass": true,
+      "failure_reason": null,
+      "retrieval_hit": true,
+      "groundedness": true,
+      "tool_accuracy": true,
+      "task_success": true,
+      "latency_ms": 134.51609999901848,
+      "estimated_cost_usd": 0.0,
+      "approval_override": null,
+      "model_names": [
+        "deterministic-eval"
+      ],
+      "input_tokens": 0,
+      "output_tokens": 0
+    }
+  ]
+}

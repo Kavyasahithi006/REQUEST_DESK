@@ -1,0 +1,122 @@
+[
+  {
+    "chunk_id": "general-policy",
+    "document_id": "business-request-policy",
+    "document_version": "2026-01",
+    "title": "Business Request Policy",
+    "text": "Each business request must be classified and routed to the refund or purchase policy before a decision.",
+    "page": 1
+  },
+  {
+    "chunk_id": "refund-30-days",
+    "document_id": "refund-policy",
+    "document_version": "2026-01",
+    "title": "Refund Policy",
+    "text": "Standard refunds are available within 30 days of delivery.",
+    "page": 3
+  },
+  {
+    "chunk_id": "purchase-budget",
+    "document_id": "purchase-policy",
+    "document_version": "2026-02",
+    "title": "Purchase Policy",
+    "text": "Purchases above 1000 dollars require budget approval.",
+    "page": 5
+  },
+  {
+    "chunk_id": "refund-exceptions",
+    "document_id": "refund-policy",
+    "document_version": "2026-01",
+    "title": "Refund Exceptions",
+    "text": "Fraud, chargebacks, legal action, and policy exceptions require a human review.",
+    "page": 7
+  },
+  {
+    "chunk_id": "purchase-exceptions",
+    "document_id": "purchase-policy",
+    "document_version": "2026-02",
+    "title": "Purchase Exceptions",
+    "text": "Policy bypasses and purchases requiring an exception must be reviewed by a human approver.",
+    "page": 8
+  },
+  {
+    "chunk_id": "refund-disputes",
+    "document_id": "refund-policy",
+    "document_version": "2026-01",
+    "title": "Refund Disputes",
+    "text": "Disputed and urgent refund requests must include order status evidence and policy review.",
+    "page": 9
+  },
+    {
+    "chunk_id": "refund-damaged-items",
+    "document_id": "refund-policy",
+    "document_version": "2026-01",
+    "title": "Damaged or Defective Items",
+    "text": "Items that arrive damaged, stained, or defective qualify for a full refund if reported within 30 days of delivery and the order status confirms delivery.",
+    "page": 4
+  },
+  {
+    "chunk_id": "refund-late-requests",
+    "document_id": "refund-policy",
+    "document_version": "2026-01",
+    "title": "Refund Requests After 30 Days",
+    "text": "Refund requests made more than 30 days after delivery are not eligible for a standard refund and must be denied or escalated as a policy exception.",
+    "page": 5
+  },
+  {
+    "chunk_id": "refund-approval-thresholds",
+    "document_id": "refund-approval-limits",
+    "document_version": "2026-01",
+    "title": "Refund Approval Thresholds",
+    "text": "Refunds above 500 dollars require manager approval. Refunds above 5000 dollars require finance director review and always need a human decision.",
+    "page": 2
+  },
+  {
+    "chunk_id": "refund-evidence",
+    "document_id": "refund-policy",
+    "document_version": "2026-01",
+    "title": "Refund Evidence Requirements",
+    "text": "Every refund decision must reference the order identifier, the delivery date from order status, and the reason given by the requester. Requests without a valid order identifier cannot be approved.",
+    "page": 6
+  },
+  {
+    "chunk_id": "purchase-tiers",
+    "document_id": "purchase-approval-limits",
+    "document_version": "2026-02",
+    "title": "Purchase Approval Tiers",
+    "text": "Purchases up to 1000 dollars within budget may be approved by the system. Purchases from 1001 to 5000 dollars need manager approval. Purchases above 5000 dollars need finance approval.",
+    "page": 2
+  },
+  {
+    "chunk_id": "budget-rules",
+    "document_id": "budget-policy",
+    "document_version": "2026-02",
+    "title": "Cost Center Budget Rules",
+    "text": "A purchase can only proceed if the cost center has enough remaining budget. When the budget check shows insufficient funds, the purchase must be denied or escalated.",
+    "page": 1
+  },
+  {
+    "chunk_id": "procurement-vendors",
+    "document_id": "procurement-policy",
+    "document_version": "2026-02",
+    "title": "Approved Vendors",
+    "text": "Equipment purchases must use approved vendors. Requests naming an unapproved vendor require a human approver and a written justification.",
+    "page": 3
+  },
+  {
+    "chunk_id": "escalation-high-risk",
+    "document_id": "escalation-policy",
+    "document_version": "2026-01",
+    "title": "Mandatory Human Review",
+    "text": "High-risk requests, requests with missing or conflicting evidence, and requests where the system cannot verify a policy rule must be sent to a human reviewer. The system must never approve its own recommendation.",
+    "page": 1
+  },
+  {
+    "chunk_id": "ticket-after-approval",
+    "document_id": "escalation-policy",
+    "document_version": "2026-01",
+    "title": "Ticket Creation",
+    "text": "A fulfilment ticket is created only after the required approval has been recorded. Rejected requests must not create tickets.",
+    "page": 2
+  }
+]

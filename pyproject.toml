@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "REQUEST_DESK"
+version = "0.1.0"
+description = "Policy-grounded internal refund and purchase request desk"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "langgraph>=1.0,<2",
+    "langgraph-checkpoint-postgres>=3.0,<4",
+    "pgvector>=0.4,<1",
+    "psycopg[binary]>=3.2,<4",
+    "pydantic-settings>=2.6,<3",
+    "uvicorn[standard]>=0.30,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx>=0.27,<1",
+    "pytest>=8,<9",
+]
+gemini-embeddings = ["google-genai>=1.0,<2"]
+local-embeddings = ["sentence-transformers>=3.0,<6"]
+anthropic = ["anthropic>=0.50,<1"]
+gemini = ["google-genai>=1.0,<2"]
+groq = ["groq>=0.20,<1"]
+langfuse = ["langfuse>=3.0,<4"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

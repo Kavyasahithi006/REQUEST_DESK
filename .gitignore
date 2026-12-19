@@ -1,0 +1,13 @@
+.env
+.env.example
+SPEC.md
+LEARNING_NOTES.md
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.dist/
+build/
