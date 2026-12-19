@@ -1,6 +1,6 @@
 # Refund and Purchase Request Desk
 
-A policy-grounded internal assistant for refund and purchase requests. The architecture and full requirements are in [SPEC.md](SPEC.md).
+A policy-grounded internal assistant for refund and purchase requests
 
 ## Run the website
 
@@ -213,7 +213,3 @@ uv run --extra dev -- python -m app.evaluation.run --golden-set tests/fixtures/g
 GitHub Actions in [.github/workflows/ci.yml](.github/workflows/ci.yml) installs with uv, runs pytest, and runs the offline golden-set evaluation. Paid model credentials are not required for CI.
 
 Dead-letter records are written to PostgreSQL by [app/failure/dead_letter.py](app/failure/dead_letter.py). Records contain request/thread IDs, a safe failure category/detail, and replay guidance. Secrets and raw request content must not be stored in traces or DLQ detail fields.
-
-## Phase status
-
-The completed milestones add typed request interpretation, a bounded SPEC-routed LangGraph, pgvector policy retrieval, typed mock tools, structured provider output and grounding checks, interrupt/resume approval, graph-backed evaluation, and Docker/CI deployment. `LEARNING_NOTES.md` records design choices as the project progresses.
