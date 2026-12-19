@@ -2,6 +2,11 @@ from datetime import UTC, datetime
 import json
 import re
 from uuid import UUID
+import logging
+
+from app.domain.interpreter import extract_order_id
+
+logger = logging.getLogger(__name__)
 
 from langgraph.types import interrupt
 from pydantic import ValidationError
@@ -34,7 +39,6 @@ from app.tools.models import (
 )
 
 
-_ORDER_ID = re.compile(r"\bORD[-_]?[A-Z0-9-]+\b", re.IGNORECASE)
 _AMOUNT = re.compile(r"(?:[$]|usd\s*)\s*([0-9]+(?:,[0-9]{3})*(?:\.[0-9]{1,2})?)", re.IGNORECASE)
 _COST_CENTER = re.compile(r"\bCC[-_]?[A-Z0-9-]+\b", re.IGNORECASE)
 
@@ -127,15 +131,15 @@ def gather_evidence_node(state: RequestGraphState, services: WorkflowServices) -
     evidence = list(state.tool_evidence)
     request_type = state.interpretation.request_type.value
     if request_type == "refund":
-        match = _ORDER_ID.search(state.request_text)
-        if match is None:
+        order_id = extract_order_id(state.request_text)
+        if order_id is None:
             evidence.append(ToolEvidence(
                 tool_name="get_order_status",
                 status=ToolStatus.NOT_RUN,
                 summary="No order ID was provided.",
             ))
         else:
-            _, result = services.tools.get_order_status(OrderStatusInput(order_id=match.group(0)))
+            _, result = services.tools.get_order_status(OrderStatusInput(order_id=order_id))
             evidence.append(result)
     elif request_type == "purchase":
         amount_match = _AMOUNT.search(state.request_text)
@@ -224,18 +228,19 @@ def _generate_decision(
     try:
         result = services.decision_generator.generate(_generation_prompt(state, feedback))
     except Exception as exc:
+        logger.warning("Model generation raised %s: %s", type(exc).__name__, exc)
         return None, f"Model generation failed ({type(exc).__name__}).", ()
     if result.status != GenerationStatus.GENERATED or result.decision is None:
+        logger.warning("Model generation failed: %s", result.error)
         return None, "Primary and fallback model generation failed.", ()
-    if str(result.decision.request_id) != state.request_id:
-        return None, "Generated response request ID did not match the active request.", ()
+    decision = result.decision.model_copy(update={"request_id": UUID(state.request_id)})
     usage = tuple({
         "provider": item.provider,
         "model": item.model,
         "input_tokens": item.input_tokens,
         "output_tokens": item.output_tokens,
     } for item in result.provider_results)
-    return result.decision, None, usage
+    return decision, None, usage
 
 
 def draft_decision_node(state: RequestGraphState, services: WorkflowServices) -> RequestGraphState:

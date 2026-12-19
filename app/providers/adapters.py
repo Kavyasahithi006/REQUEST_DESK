@@ -49,7 +49,10 @@ class GeminiAdapter(ModelProvider):
         response = self.client.models.generate_content(
             model=self.model,
             contents=prompt,
-            config={"http_options": {"timeout": int(timeout_seconds * 1000)}},
+                       config={
+                "http_options": {"timeout": int(timeout_seconds * 1000)},
+                "response_mime_type": "application/json",
+            },
         )
         usage = getattr(response, "usage_metadata", None)
         return ModelResult(

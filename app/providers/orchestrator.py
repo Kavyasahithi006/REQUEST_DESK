@@ -1,11 +1,23 @@
 from enum import StrEnum
 import json
-
+import logging
+import re
 from app.config import Settings
 from app.models.response import StructuredDecision
 from app.providers.adapters import create_provider
 from app.providers.base import ModelProvider, ModelResult
+logger = logging.getLogger(__name__)
 
+
+def _parse_decision(text: str) -> StructuredDecision:
+    cleaned = text.strip()
+    fenced = re.search(r"```(?:json)?\s*(.*?)```", cleaned, re.DOTALL)
+    if fenced:
+        cleaned = fenced.group(1).strip()
+    start, end = cleaned.find("{"), cleaned.rfind("}")
+    if start != -1 and end > start:
+        cleaned = cleaned[start:end + 1]
+    return StructuredDecision.model_validate(json.loads(cleaned))
 
 class GenerationStatus(StrEnum):
     GENERATED = "generated"
@@ -52,10 +64,12 @@ class ModelOrchestrator:
             provider_results.append(result)
             return GenerationResult(
                 status=GenerationStatus.GENERATED,
-                decision=StructuredDecision.model_validate(json.loads(result.text)),
+                decision=_parse_decision(result.text),
                 provider_results=tuple(provider_results),
             )
         except Exception as primary_error:
+            logger.warning("Primary provide" \
+            "r failed: %s: %s", type(primary_error).__name__, primary_error)
             try:
                 fallback = self.fallback or create_provider(
                     self.settings,
@@ -65,7 +79,7 @@ class ModelOrchestrator:
                 provider_results.append(result)
                 return GenerationResult(
                     status=GenerationStatus.GENERATED,
-                    decision=StructuredDecision.model_validate(json.loads(result.text)),
+                    decision=_parse_decision(result.text),
                     provider_results=tuple(provider_results),
                 )
             except Exception as fallback_error:
